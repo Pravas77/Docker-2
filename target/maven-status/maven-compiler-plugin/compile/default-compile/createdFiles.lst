@@ -1,0 +1,4 @@
+com\telusko\student_app\StudentAppApplication.class
+com\telusko\student_app\StudentRepo.class
+com\telusko\student_app\Student.class
+com\telusko\student_app\StudentController.class
